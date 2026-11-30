@@ -8,7 +8,7 @@ export function HomePage() {
             ยินดีต้อนรับเข้าสู่เว็บไซต์ ต๊ะ👋
         </p>
 
-        <a href="#/adnmin"
+        <a href="#/"
         class="mt-6 inline-block rounded-lg bg-sky-700
         px-6 py-3 font-semibold text-white hover:bg-sky-800">
             ไปหน้าแอดมิน →
