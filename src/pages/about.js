@@ -5,7 +5,7 @@ export function AboutPage() {
             About Page
         </h1>
         <p class="mt-2 text-slate-500">
-            Welcome 👋
+            Welcome ต๊ะ👋
         </p>
 
         <a href="#/"
