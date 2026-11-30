@@ -5,7 +5,7 @@ export function HomePage() {
             Welcome 👋
         </h1>
         <p class="mt-2 text-slate-500">
-            ยินดีต้อนรับเข้าสู่เว็บไซต์
+            ยินดีต้อนรับเข้าสู่เว็บไซต์ ต๊ะ👋
         </p>
 
         <a href="#/admin"
